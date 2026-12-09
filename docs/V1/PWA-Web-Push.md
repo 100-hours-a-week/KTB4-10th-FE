@@ -1,8 +1,8 @@
-# V1 PWA·Web Push 기반
+# PWA 및 Web Push
 
 ## 1. 현재 구현 범위
 
-V1 FE는 표준 Web Push를 받을 수 있는 최소 PWA 기반을 구성한다.
+KGB는 홈 화면 설치와 표준 Web Push를 지원한다.
 
 - Web App Manifest와 192px·512px 아이콘
 - 홈 화면 설치 시 `standalone` 표시
@@ -12,7 +12,7 @@ V1 FE는 표준 Web Push를 받을 수 있는 최소 PWA 기반을 구성한다.
 - 사용자 동의 시 브라우저 Push 구독을 생성하고 현재 회원·세션으로 등록
 - 로그아웃·탈퇴 시 현재 브라우저 구독 해제
 
-이 단계에서 Service Worker는 `fetch` 이벤트를 사용하거나 정적 파일을 캐시하지 않는다. 따라서 기존 S3·CloudFront 배포와 브라우저 캐시 전략을 가로채지 않는다.
+Service Worker는 `fetch` 이벤트를 사용하거나 정적 파일을 캐시하지 않는다. 따라서 기존 S3·CloudFront 배포와 브라우저 캐시 전략을 가로채지 않는다.
 
 ## 2. Manifest 계약
 
